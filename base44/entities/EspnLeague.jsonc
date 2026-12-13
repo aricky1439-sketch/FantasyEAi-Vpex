@@ -1,0 +1,21 @@
+{
+  "name": "EspnLeague",
+  "type": "object",
+  "properties": {
+    "league_id": {
+      "type": "string",
+      "description": "ESPN fantasy league ID"
+    },
+    "league_name": {
+      "type": "string",
+      "description": "League display name"
+    },
+    "season": {
+      "type": "integer",
+      "description": "NFL season year"
+    }
+  },
+  "required": [
+    "league_id"
+  ]
+}
